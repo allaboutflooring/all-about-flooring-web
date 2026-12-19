@@ -1,3 +1,6 @@
+# gs-tools: duplicate post removed
+/blog/signs-hardwood-floors-refinishing/  /blog/signs-hardwood-floors-need-refinishing-tampa/  301
+
 # gs-tools: /blogs/ moved to /blog/
 /blogs           /blog/                 301
 /blogs/*         /blog/:splat           301
